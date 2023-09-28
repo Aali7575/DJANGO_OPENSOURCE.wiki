@@ -1,14 +1,11 @@
 # WELCOME TO MY xdays OF learning django!
 ## DAY 1.1
-Okay, so when building a project using Django. Your project usually consists a number of apps, yeah? 
-So since we have created our environment , we shall now install Django 
+We learning about the importance of creating virtual environments
+1. It helps to isolate the project from any changes that might happen to your OS or other programs 
+2. It allows you to control the versions of the tools and libraries that your project depends on 
+3. Makes it easy to share the project with others, since they can simply install the same environment and run the project without having to worry about compatibility issues 
 
-We use 
-“pipenv install django”
+So in python we use 
+“pipenv shell” to create a virtual environment 
 
-So the name of our project is doing to be trial 
-
-So to start our project, we use 
-“django-admin startproject trial .”
-
-Do not forget the . at the end, to avoid repetition😊
+#django #python
